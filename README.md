@@ -16,4 +16,4 @@ This archived hackathon prototype links shipments, invoices and trade documents.
 
 [Prototype repository](https://github.com/MakikoOhashi/trade-shelf-agent) · [Agent skill on Agensi](https://www.agensi.io/skills/trade-shelf-agent)
 
-[Full portfolio](https://makikoohashi.github.io/) · [Personal apps (KIMA)](https://github.com/MakikoOhashi/kima-app-policies)
+[Full portfolio](https://github.com/MakikoOhashi/MakikoOhashi/tree/main/portfolio) · [Personal apps (KIMA)](https://github.com/MakikoOhashi/kima-app-policies)
