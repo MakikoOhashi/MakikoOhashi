@@ -91,7 +91,6 @@ Available on the [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3
 
 Additional apps and small tools I've built across web, iOS, Shopify, and business workflows.
 
-[View all projects on KIMA →](https://kima-7jx.pages.dev/)
 
 <details>
 <summary>Experiments</summary>
