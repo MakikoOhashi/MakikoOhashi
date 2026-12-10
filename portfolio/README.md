@@ -51,23 +51,9 @@ Live on [App Store](https://apps.shopify.com/tracktoinventory?locale=en). Featur
 
 [![Inbound Tracking](assets/Inbound.png)](https://apps.shopify.com/tracktoinventory?locale=en)
 
-## Pocket Shiroiro - iOS Bookkeeping App
-
-A lightweight bookkeeping app for Japanese sole proprietors.
-
-Built to make white-tax-return bookkeeping simple: users can record income and expenses, categorize transactions, and save their data directly to their own Notion database.
-
-The app focuses on practical solo-business workflows rather than full accounting software complexity.
-
-Available on the [App Store](https://apps.apple.com/jp/app/pocket-shiroiro/id6777675053). Includes a [Notion template](https://www.notion.com/ja/templates/pocket-shiroiro?clientBuildTarget=client) for saving bookkeeping data.
-
-`SwiftUI` `Notion API` `Cloudflare Workers` `StoreKit`
-
-[App Store](https://apps.apple.com/jp/app/pocket-shiroiro/id6777675053) · [Notion Template](https://www.notion.com/ja/templates/pocket-shiroiro?clientBuildTarget=client)
-
-![Pocket Shiroiro](assets/PocketShiroiro-ios.png)
-
 ## WAKARUMADE - iOS Math Learning App
+
+Winning a hackathon prize encouraged me to keep developing WAKARUMADE.
 
 A comprehension-first math learning app now available on iOS.
 
@@ -86,6 +72,37 @@ Available on the [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3
 [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401) · [GitHub](https://github.com/MakikoOhashi/wakarumade)
 
 ![WAKARUMADE](assets/Wakarumade-ios.png)
+
+## Trade Shelf Agent (Hackathon Project)
+
+AI operational assistant for trade and logistics workflows, built to organize shipment, invoice, and trade-document states while handling ambiguous operational inquiries from sales teams.
+
+Designed around relationship resolution across Shipment / Invoice / SI records, with Slack and web inputs feeding a unified workflow layer backed by Azure OpenAI.
+
+Explored human-in-the-loop approvals, activity trace design, and auditability patterns for operational AI systems. Built for Microsoft Agent Hackathon 2026.
+
+[GitHub](https://github.com/MakikoOhashi/trade-shelf-agent) · [Live Demo](https://trade-shelf-agent-web-eng2hrd9cnbadsck.japanwest-01.azurewebsites.net/) · [Demo Video](https://www.youtube.com/watch?v=f34dxzyMoKc) · [Zenn Article](https://zenn.dev/kimadev/articles/557c4ba398a5e2)
+
+<details>
+<summary>Other published apps</summary>
+
+## Pocket Shiroiro - iOS Bookkeeping App
+
+A lightweight bookkeeping app for Japanese sole proprietors.
+
+Built to make white-tax-return bookkeeping simple: users can record income and expenses, categorize transactions, and save their data directly to their own Notion database.
+
+The app focuses on practical solo-business workflows rather than full accounting software complexity.
+
+Available on the [App Store](https://apps.apple.com/jp/app/pocket-shiroiro/id6777675053). Includes a [Notion template](https://www.notion.com/ja/templates/pocket-shiroiro?clientBuildTarget=client) for saving bookkeeping data.
+
+`SwiftUI` `Notion API` `Cloudflare Workers` `StoreKit`
+
+[App Store](https://apps.apple.com/jp/app/pocket-shiroiro/id6777675053) · [Notion Template](https://www.notion.com/ja/templates/pocket-shiroiro?clientBuildTarget=client)
+
+![Pocket Shiroiro](assets/PocketShiroiro-ios.png)
+
+</details>
 
 ### More Projects
 
@@ -144,16 +161,6 @@ Built as a lightweight product on Cloudflare Pages and Workers, with Supabase fo
 Explored how to separate learner-facing coaching from operational intelligence while making AI-run company decisions visible in the UI.
 
 [Live Demo](https://coaching-company-next.pages.dev/) · [GitHub](https://github.com/MakikoOhashi/coaching-company) · [Demo Video](https://www.youtube.com/watch?v=ryLPaiVdb6Y) · [DevPost](https://devpost.com/software/coaching-company-ops) · [Airia Agent](https://community.airia.ai/import-agent/CUmyXGjL4IrFhDEcjQznpq2epY8nbHSU3qyYLepa2SY)
-
-### Trade Shelf Agent (Hackathon Project)
-
-AI operational assistant for trade and logistics workflows, built to organize shipment, invoice, and trade-document states while handling ambiguous operational inquiries from sales teams.
-
-Designed around relationship resolution across Shipment / Invoice / SI records, with Slack and web inputs feeding a unified workflow layer backed by Azure OpenAI.
-
-Explored human-in-the-loop approvals, activity trace design, and auditability patterns for operational AI systems. Built for Microsoft Agent Hackathon 2026.
-
-[GitHub](https://github.com/MakikoOhashi/trade-shelf-agent) · [Live Demo](https://trade-shelf-agent-web-eng2hrd9cnbadsck.japanwest-01.azurewebsites.net/) · [Demo Video](https://www.youtube.com/watch?v=f34dxzyMoKc) · [Zenn Article](https://zenn.dev/kimadev/articles/557c4ba398a5e2)
 
 ### Natural Language Workflow Automation (Hackathon Project)
 
