@@ -73,6 +73,16 @@ Available on the [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3
 
 ![WAKARUMADE](assets/Wakarumade-ios.png)
 
+## 管理業務コーチング
+
+Learners preparing for Japan’s condominium management supervisor exam (管理業務主任者試験) can practice with past questions in the [web app](https://coaching-company-next.pages.dev/). On [LINE](https://line.me/R/ti/p/@291zgona), they can answer a daily four-choice question in chat and open the web app from the menu.
+
+The [guide for AI agents](https://coaching-company-next.pages.dev/agent) and [`llms.txt`](https://coaching-company-next.pages.dev/llms.txt) explain how to work through a question with a learner, one answer choice at a time. I wrote about building the read-only API with Cloudflare Workers and D1 in this [technical article](https://reedge-media.rewired.jp/posts/cloudflare-workers-agent-service).
+
+| Web app · Agent guide | LINE · Daily quiz |
+| :---: | :---: |
+| <img src="assets/coaching-web.png" width="330" alt="Web app with the link to the AI agent guide"> | <img src="assets/coaching-line.png" width="330" alt="Daily quiz in LINE with a menu link to the web app"> |
+
 ## Trade Shelf Agent (Hackathon Project)
 
 AI operational assistant for trade and logistics workflows, built to organize shipment, invoice, and trade-document states while handling ambiguous operational inquiries from sales teams.
@@ -82,12 +92,6 @@ Designed around relationship resolution across Shipment / Invoice / SI records, 
 Explored human-in-the-loop approvals, activity trace design, and auditability patterns for operational AI systems. Built for Microsoft Agent Hackathon 2026.
 
 [GitHub](https://github.com/MakikoOhashi/trade-shelf-agent) · [Live Demo](https://trade-shelf-agent-web-eng2hrd9cnbadsck.japanwest-01.azurewebsites.net/) · [Demo Video](https://www.youtube.com/watch?v=f34dxzyMoKc) · [Zenn Article](https://zenn.dev/kimadev/articles/557c4ba398a5e2)
-
-## 管理業務コーチング
-
-Learners preparing for Japan’s condominium management supervisor exam (管理業務主任者試験) can practice with past questions in the [web app](https://coaching-company-next.pages.dev/). On [LINE](https://line.me/R/ti/p/@291zgona), they can answer a daily four-choice question in chat and open the web app from the menu.
-
-The [guide for AI agents](https://coaching-company-next.pages.dev/agent) and [`llms.txt`](https://coaching-company-next.pages.dev/llms.txt) explain how to work through a question with a learner, one answer choice at a time. I wrote about building the read-only API with Cloudflare Workers and D1 in this [technical article](https://reedge-media.rewired.jp/posts/cloudflare-workers-agent-service).
 
 <details>
 <summary>Other published apps</summary>
