@@ -14,6 +14,6 @@ I shipped a Shopify app that tracks incoming shipments from trade documents and 
 
 This archived hackathon prototype links shipments, invoices and trade documents. When a decision is ambiguous, it asks a person to review and approve it.
 
-[Prototype repository](https://github.com/MakikoOhashi/trade-shelf-agent)
+[Prototype repository](https://github.com/MakikoOhashi/trade-shelf-agent) · [Agent skill on Agensi](https://www.agensi.io/skills/trade-shelf-agent)
 
 [Full portfolio](https://makikoohashi.github.io/) · [Personal apps (KIMA)](https://github.com/MakikoOhashi/kima-app-policies)
