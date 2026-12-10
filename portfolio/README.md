@@ -131,7 +131,7 @@ Backend-only forecasting prototype that separates deterministic demand calculati
 
 This section focuses on backend design experiments — a concise log of architecture and reproducibility checks.
 
-[GitHub](https://github.com/MakikoOhashi/Forecast-Ready) · [Demo Video](https://youtu.be/wwGYLxHi4lw) · [Certificates](https://makikoohashi.github.io/docs/Motia_Certificates.pdf)
+[GitHub](https://github.com/MakikoOhashi/Forecast-Ready) · [Demo Video](https://youtu.be/wwGYLxHi4lw) · [Certificates](assets/certificates/Motia_Certificates.pdf)
 
 ### Ruidaichan – AI-to-PDF Math Worksheet Generator (iOS + Server)
 
@@ -182,7 +182,7 @@ Learned the limits of language interfaces in multi-step business processes.
 
 Did not continue as a backend-first system.
 
-[GitHub](https://github.com/MakikoOhashi/sales-reservation-agent) · [Demo Video](https://www.youtube.com/watch?v=sz1uaFGe8ds) · [Certificate](https://makikoohashi.github.io/docs/AI_Agents.pdf)
+[GitHub](https://github.com/MakikoOhashi/sales-reservation-agent) · [Demo Video](https://www.youtube.com/watch?v=sz1uaFGe8ds) · [Certificate](assets/certificates/AI_Agents.pdf)
 
 ### Stable Difficulty Generation Engine (Hackathon Project)
 
@@ -220,7 +220,7 @@ Detects hesitation patterns and triggers optional, non-solution nudges without c
 
 Built for WeMakeDevs Vision Hackathon
 
-[GitHub](https://github.com/MakikoOhashi/pencil-stuck-marker) · [Demo Video](https://www.youtube.com/watch?v=FxaYav5PJaU) · [Certificate](https://makikoohashi.github.io/docs/VisionAgents.pdf)
+[GitHub](https://github.com/MakikoOhashi/pencil-stuck-marker) · [Demo Video](https://www.youtube.com/watch?v=FxaYav5PJaU) · [Certificate](assets/certificates/VisionAgents.pdf)
 
 </details>
 
