@@ -205,16 +205,6 @@ Built for WeMakeDevs Vision Hackathon
 
 </details>
 
-## Shopify Development
-
-Developed Shopify stores for small businesses, including full store builds, theme customization, and feature improvements.
-
-`Shopify` `Liquid`
-
-[Shopify Partner Account](https://partners.shopify.com/3728861/)
-
-<img width="31%" src="assets/DAISUKI.png" alt="DAISUKI"> <img width="31%" src="assets/DISCOUNT.png" alt="DISCOUNT"> <img width="31%" src="assets/HONOLULU.png" alt="HONOLULU">
-
 ## Skills
 
 ### Frontend
