@@ -77,15 +77,15 @@ The native iOS version uses on-device OCR and a teacher-style chat flow to turn 
 
 Started as a solo project for [Hack This Fall](https://devfolio.co/projects/wakarumade-f890) and evolved through rapid iteration with real user feedback. The app adjusts difficulty in real time based on student performance.
 
-Available on the [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401) and on the [landing page](https://wakarumade-app.vercel.app/). Built for [Hack This Fall](https://devfolio.co/projects/wakarumade-f890).
+Available on the [App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401). Built for [Hack This Fall](https://devfolio.co/projects/wakarumade-f890).
 
 🏆 Selected for Hacker House and Demo Day as one of the top finalist projects from the month-long hackathon.
 
 `SwiftUI` `Supabase` `Gemini`
 
-[App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401) · [Landing Page](https://wakarumade-app.vercel.app/) · [GitHub](https://github.com/MakikoOhashi/wakarumade)
+[App Store](https://apps.apple.com/jp/app/%E3%82%8F%E3%81%8B%E3%82%8B%E3%81%BE%E3%81%A7/id6760085401) · [GitHub](https://github.com/MakikoOhashi/wakarumade)
 
-[![WAKARUMADE](assets/Wakarumade-ios.png)](https://wakarumade-app.vercel.app/)
+![WAKARUMADE](assets/Wakarumade-ios.png)
 
 ### More Projects
 
@@ -116,7 +116,7 @@ iOS-native app that generates printable A4 math worksheets from photographed pro
 
 **Status:** Available on the App Store
 
-[App Store](https://apps.apple.com/jp/app/id6759811359) · [GitHub (iOS App)](https://github.com/MakikoOhashi/ruidaichan) · [GitHub (Server)](https://github.com/MakikoOhashi/ruidaichan-api)
+[App Store](https://apps.apple.com/jp/app/id6759811359) · [GitHub (Server)](https://github.com/MakikoOhashi/ruidaichan-api)
 
 ### MentorHQ – AI Learning OS (Hackathon Project)
 
@@ -133,7 +133,7 @@ Built with Next.js, React, TypeScript, Firestore, and Gemini.
 
 **Status:** Built for Findy AI Hackathon 2026.
 
-[Live Demo](https://mentorhq-528335584921.asia-northeast2.run.app/) · [GitHub](https://github.com/MakikoOhashi/mentorHQ) · [Demo Video](https://youtu.be/eRULBU8svRM) · [Proto Pedia](https://protopedia.net/prototype/8775)
+[GitHub](https://github.com/MakikoOhashi/mentorHQ) · [Demo Video](https://youtu.be/eRULBU8svRM) · [Proto Pedia](https://protopedia.net/prototype/8775)
 
 ### Coaching Company Ops (Hackathon Project)
 
@@ -143,7 +143,7 @@ Built as a lightweight product on Cloudflare Pages and Workers, with Supabase fo
 
 Explored how to separate learner-facing coaching from operational intelligence while making AI-run company decisions visible in the UI.
 
-[Live Demo](https://coaching-company.pages.dev/) · [GitHub](https://github.com/MakikoOhashi/coaching-company) · [Demo Video](https://www.youtube.com/watch?v=ryLPaiVdb6Y) · [DevPost](https://devpost.com/software/coaching-company-ops) · [Airia Agent](https://community.airia.ai/import-agent/CUmyXGjL4IrFhDEcjQznpq2epY8nbHSU3qyYLepa2SY)
+[Live Demo](https://coaching-company-next.pages.dev/) · [GitHub](https://github.com/MakikoOhashi/coaching-company) · [Demo Video](https://www.youtube.com/watch?v=ryLPaiVdb6Y) · [DevPost](https://devpost.com/software/coaching-company-ops) · [Airia Agent](https://community.airia.ai/import-agent/CUmyXGjL4IrFhDEcjQznpq2epY8nbHSU3qyYLepa2SY)
 
 ### Trade Shelf Agent (Hackathon Project)
 
@@ -185,7 +185,7 @@ Simulates tax audit trigger questions from spreadsheet-based bookkeeping data us
 
 Built for Gemini3 Hackathon
 
-[GitHub](https://github.com/MakikoOhashi/Gemini-Expense-Tracker) · [Live Demo](https://gemini-expense-tracker.onrender.com/) · [Demo Video](https://youtu.be/c9D62P5rvTc) · [DevPost](https://devpost.com/software/gemini-powered-expense-tracker)
+[GitHub](https://github.com/MakikoOhashi/Gemini-Expense-Tracker) · [Demo Video](https://youtu.be/c9D62P5rvTc) · [DevPost](https://devpost.com/software/gemini-powered-expense-tracker)
 
 ### Pencil Stuck Marker (Hackathon Project)
 
